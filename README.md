@@ -1,89 +1,133 @@
-<h1 align="center">Hi 👋, I'm Kavin Kumar</h1>
-<h3 align="center">Full Stack Developer • MERN Stack • Problem Solver</h3>
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&text=Kavin%20Kumar&fontSize=65&color=0:0f172a,100:2563eb&fontColor=ffffff"/>
+
+# Building products, solving problems, and turning ideas into reality.
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=3B82F6&center=true&width=800&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Problem+Solver;Always+Learning+New+Things" />
+
+</div>
+
+<br>
+
+<table>
+<tr>
+
+<td width="65%">
+
+## 👋 Hello World
+
+I'm **Kavin Kumar**, a Computer Science student passionate about creating modern web applications and continuously improving my problem-solving skills.
+
+Currently focused on:
+
+* 🚀 Full Stack Development
+* ⚛️ React & Next.js
+* 📚 Data Structures & Algorithms
+* 🌍 Open Source Contributions
+
+</td>
+
+<td width="35%">
+
+### 📌 Status
+
+```txt id="2llqna"
+Location : India
+
+Role     : Student Developer
+
+Focus    : MERN Stack
+
+Learning : Next.js
+
+Coffee   : ██████████ 100%
+```
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-## 👨‍💻 About Me
+# ⚡ Tech Universe
 
-- 🌱 Currently learning **MERN Stack, Data Structures & Algorithms, Next.js**
-- 🚀 Passionate about **building scalable web applications**
-- 🤝 Open to collaborate on **Open Source Web Development Projects**
-- 💬 Ask me about **C++, JavaScript, React, and DSA**
-- 📫 Reach me at **kavin88701@gmail.com**
-- ⚡ Fun fact: *I enjoy solving coding problems and building cool web apps*
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,mongodb,express,js,html,css,tailwind,bootstrap,python,java,mysql,firebase,git,github,vscode,postman&perline=9" />
+
+</div>
 
 ---
 
-# 🌐 Connect With Me
+# 🚀 What I'm Building
 
-<p align="left">
-<a href="https://linkedin.com/in/ckavinkumar" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+<div align="center">
+
+| Project                    | Description                          |
+| -------------------------- | ------------------------------------ |
+| 🏆 Online Auction Platform | Real-time collectible auction system |
+| 📄 InvoiceHub              | Smart invoice management platform    |
+| 🎬 Cinemate                | Movie discovery application          |
+| 🌐 Portfolio               | Modern developer portfolio website   |
+
+</div>
+
+---
+
+# 📊 Analytics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=kavinkumar1603&show_icons=true&theme=transparent&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinkumar1603&layout=compact&theme=transparent&hide_border=true"/>
+
+</div>
+
+---
+
+# 🐍 Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+
+</div>
+
+---
+
+# 🌐 Find Me Here
+
+<div align="center">
+
+<a href="https://linkedin.com/in/ckavinkumar">
+<img src="https://skillicons.dev/icons?i=linkedin" width="60"/>
 </a>
-<a href="https://leetcode.com/kavin88701" target="_blank">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" height="40"/>
+
+   
+
+<a href="mailto:kavin88701@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="60"/>
 </a>
-<a href="https://www.topcoder.com/members/636017" target="_blank">
-<img src="https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/48/external-topcoder-a-global-crowdsourcing-community-with-members-from-around-the-world-logo-shadow-tal-revivo.png" height="40"/>
+
+   
+
+<a href="https://leetcode.com/kavin88701">
+<img src="https://assets.leetcode.com/static_assets/public/icons/favicon-96x96.png" width="60"/>
 </a>
-</p>
 
----
+</div>
 
-# 🛠️ Tech Stack
+<br>
 
-### 🎨 Frontend
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap" />
-</p>
+<div align="center">
 
-### ⚙️ Backend
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,python" />
-</p>
+## 💭 Current Mindset
 
-### 🗄️ Databases
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,firebase" />
-</p>
+> Build things that people actually use.
 
-### ☁️ Cloud & DevOps
-<p>
-<img src="https://skillicons.dev/icons?i=aws,gcp" />
-</p>
+</div>
 
-### 🧰 Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,postman,bash" />
-</p>
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=kavinkumar1603&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinkumar1603&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kavinkumar1603&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-# 🏆 Achievements
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=kavinkumar1603&theme=onestar&no-frame=true&margin-w=15&margin-h=15"/>
-</p>
-
----
-
-# 🚀 Quote I Follow
-
-> *"First, solve the problem. Then, write the code."* – John Johnson
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f172a,100:2563eb"/>
